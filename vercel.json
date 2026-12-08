@@ -2,11 +2,11 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "backend": {
-      "root": "backend",
+      "root": "CE2",
       "framework": "express"
     },
     "react": {
-      "root": "frontend/react",
+      "root": "CE3",
       "framework": "vite"
     }
   },

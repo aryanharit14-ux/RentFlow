@@ -1,0 +1,1610 @@
+
+> rentflow-backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.14[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting child process[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T10:54:40.206Z] POST   /signup 201 538ms[0m
+[32m[HTTP] [2026-10-08T10:54:40.521Z] POST   /login 200 308ms[0m
+[33m[HTTP] [2026-10-08T10:54:40.874Z] POST   /verify 400 178ms[0m
+[32m[HTTP] [2026-10-08T10:54:50.258Z] POST   /signup 201 486ms[0m
+[32m[HTTP] [2026-10-08T10:54:50.635Z] POST   /login 200 370ms[0m
+[32m[HTTP] [2026-10-08T10:55:27.356Z] POST   /signup 201 474ms[0m
+[32m[HTTP] [2026-10-08T10:55:27.666Z] POST   /login 200 302ms[0m
+[32m[HTTP] [2026-10-08T10:55:50.807Z] POST   /signup 201 881ms[0m
+[32m[HTTP] [2026-10-08T10:55:51.145Z] POST   /login 200 331ms[0m
+[Payment] Verify error: RangeError: Input buffers must have the same byte length
+    at verifyPayment (/Users/aryan/Documents/RentFlow/backend/controllers/paymentController.js:78:36)
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  code: 'ERR_CRYPTO_TIMING_SAFE_EQUAL_LENGTH'
+}
+[31m[HTTP] [2026-10-08T10:55:56.011Z] POST   /verify 500 311ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T10:56:34.370Z] POST   /signup 201 593ms[0m
+[32m[HTTP] [2026-10-08T10:56:34.668Z] POST   /login 200 289ms[0m
+[33m[HTTP] [2026-10-08T10:56:39.122Z] POST   /verify 400 423ms[0m
+[32m[HTTP] [2026-10-08T10:57:04.923Z] POST   /signup 201 584ms[0m
+[32m[HTTP] [2026-10-08T10:57:05.243Z] POST   /login 200 309ms[0m
+[33m[HTTP] [2026-10-08T10:57:09.875Z] POST   /verify 400 184ms[0m
+[32m[HTTP] [2026-10-08T10:58:09.674Z] POST   /signup 201 560ms[0m
+[32m[HTTP] [2026-10-08T10:58:09.979Z] POST   /login 200 293ms[0m
+[32m[HTTP] [2026-10-08T10:59:49.574Z] GET    / 200 387ms[0m
+[32m[HTTP] [2026-10-08T11:25:17.252Z] GET    /api/health 200 2ms[0m
+[32m[HTTP] [2026-10-08T11:25:21.967Z] GET    / 200 1140ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T11:43:22.129Z] GET    /api/health 200 9ms[0m
+[32m[HTTP] [2026-10-08T11:43:26.671Z] GET    / 200 323ms[0m
+[32m[HTTP] [2026-10-08T11:43:30.722Z] GET    / 200 306ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:95:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:107:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T11:45:13.622Z] GET    /api/health 200 3ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:95:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:107:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T11:45:55.046Z] GET    /api/health 200 4ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:96:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:109:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:99:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:99:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:112:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:112:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:99:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:99:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:112:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:112:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[33m[HTTP] [2026-10-08T11:48:14.952Z] GET    /?category=%5Bobject+Object%5D 400 6ms[0m
+[33m[HTTP] [2026-10-08T11:48:32.013Z] GET    /12345 400 1ms[0m
+[33m[HTTP] [2026-10-08T11:48:42.642Z] POST   /login 400 3ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.173Z] POST   /login 400 1ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.185Z] POST   /login 400 0ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.196Z] POST   /login 400 1ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.207Z] POST   /login 400 0ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.218Z] POST   / 429 0ms[0m
+[33m[HTTP] [2026-10-08T11:48:50.229Z] POST   / 429 1ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T11:54:51.896Z] POST   /signup 201 454ms[0m
+[32m[HTTP] [2026-10-08T11:55:09.180Z] POST   /login 200 265ms[0m
+[32m[HTTP] [2026-10-08T11:55:32.740Z] POST   /signup 201 475ms[0m
+[32m[HTTP] [2026-10-08T11:55:33.037Z] POST   /login 200 279ms[0m
+[33m[HTTP] [2026-10-08T11:59:53.668Z] POST   / 400 4ms[0m
+[31m[HTTP] [2026-10-08T12:00:21.747Z] POST   /api/listings 500 6ms[0m
+[32m[HTTP] [2026-10-08T12:00:42.173Z] POST   / 201 1042ms[0m
+[32m[HTTP] [2026-10-08T12:00:50.713Z] POST   / 201 496ms[0m
+[33m[HTTP] [2026-10-08T12:00:58.258Z] POST   / 400 158ms[0m
+[33m[HTTP] [2026-10-08T12:01:18.459Z] GET    /users 403 1ms[0m
+[32m[HTTP] [2026-10-08T12:01:59.700Z] POST   /login 200 585ms[0m
+[32m[HTTP] [2026-10-08T12:02:08.214Z] GET    /users 200 192ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T12:25:04.783Z] GET    /api/health 200 4ms[0m
+[32m[HTTP] [2026-10-08T12:25:05.128Z] GET    / 200 333ms[0m
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:100:20)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+ValidationError: options.validate.keyGenerator is not recognized. Supported validate options are: ip, trustProxy, xForwardedForHeader, forwardedHeader, positiveHits, unsharedStore, singleCount, limit, draftPolliHeaders, onLimitReached, headersDraftVersion, headersResetTime, knownOptions, validationsConfig, creationStack, ipv6Subnet, ipv6SubnetOrKeyGenerator, keyGeneratorIpFallback, windowMs, default. See https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/ for more information.
+    at Object.validationsConfig (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:617:15)
+    at wrappedValidations.<computed> [as validationsConfig] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:793:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_UNKNOWN_VALIDATION',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_UNKNOWN_VALIDATION/'
+}
+ValidationError: Custom keyGenerator appears to use request IP without calling the ipKeyGenerator helper function for IPv6 addresses. This could allow IPv6 users to bypass limits. See https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/ for more information.
+    at Object.keyGeneratorIpFallback (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:674:13)
+    at wrappedValidations.<computed> [as keyGeneratorIpFallback] (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:726:22)
+    at parseOptions (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:803:16)
+    at rateLimit (/Users/aryan/Documents/RentFlow/backend/node_modules/express-rate-limit/dist/index.cjs:885:18)
+    at Object.<anonymous> (/Users/aryan/Documents/RentFlow/backend/server.js:113:24)
+    at Module._compile (node:internal/modules/cjs/loader:1934:14)
+    at Object..js (node:internal/modules/cjs/loader:2074:10)
+    at Module.load (node:internal/modules/cjs/loader:1656:32)
+    at Module._load (node:internal/modules/cjs/loader:1448:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:261:19) {
+  code: 'ERR_ERL_KEY_GEN_IPV6',
+  help: 'https://express-rate-limit.github.io/ERR_ERL_KEY_GEN_IPV6/'
+}
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[nodemon] restarting due to changes...[39m
+[32m[nodemon] starting `node server.js`[39m
+[DB] MongoDB connected successfully.
+[Server] RentFlow API running on http://localhost:5002
+[Server] Environment : development
+[Server] CORS origin  : http://localhost:5173, http://127.0.0.1:5173, http://localhost:5501, http://127.0.0.1:5501, http://127.0.0.1:5500
+[Server] Health check : http://localhost:5002/api/health
+[32m[HTTP] [2026-10-08T13:31:10.155Z] GET    /api/health 200 4ms[0m
+[32m[HTTP] [2026-10-08T13:31:43.595Z] GET    /api/health 200 1ms[0m
+[31m[nodemon] app crashed - waiting for file changes before starting...[39m

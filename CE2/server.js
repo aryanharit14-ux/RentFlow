@@ -134,6 +134,18 @@ app.use('/api/auth/forgot-password/reset', otpLimiter);
 // authMiddleware -> paymentLimiter -> existing payment route
 
 // ── 5. API Routes ─────────────────────────────────────────────────────────────
+// A warm serverless instance can survive a failed initial connection.
+app.use('/api', async (req, res, next) => {
+    if (!process.env.VERCEL) return next();
+    const connected = await connectDB();
+    // Health endpoints report their own database status, including missing config.
+    if (connected || req.path === '/' || req.path === '/health') return next();
+    return res.status(503).json({
+        success: false,
+        message: 'Database temporarily unavailable. Please try again shortly.',
+    });
+});
+
 // User-facing routes (from main)
 app.use('/api/listings', require('./routes/listings'));
 app.use("/api/payment", authenticateToken, paymentLimiter, require("./routes/payment"));
@@ -226,11 +238,9 @@ const startServer = async () => {
     });
 };
 
-// Start HTTP server when executed directly; connect to DB when loaded in serverless runtime
+// Serverless requests connect through the API middleware.
 if (require.main === module) {
     startServer();
-} else {
-    connectDB();
 }
 
 // Export the Express app for Vercel Serverless Functions
